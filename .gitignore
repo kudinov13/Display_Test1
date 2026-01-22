@@ -1,0 +1,42 @@
+# Временные файлы ОС
+.DS_Store
+Thumbs.db
+
+# Среда разработки
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Зависимости
+node_modules/
+vendor/
+packages/
+
+# Сборки и бинарники
+bin/
+obj/
+build/
+dist/
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+*.lib
+*.cache
+
+# Конфигурационные файлы с секретами
+.env
+.env.local
+*.config
+appsettings*.json
+
+# Логи
+*.log
+logs/
+
+# Системные файлы
+*.suo
+*.user
+*.userosscache
